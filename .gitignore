@@ -1,0 +1,25 @@
+# Maven
+target/
+.mvn/
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local env
+.env
+.env.*
+
+# TLS overrides
+*.pem

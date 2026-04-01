@@ -1,0 +1,30 @@
+server:
+  port: 8443
+  http2:
+    enabled: true
+  ssl:
+    enabled: true
+    certificate: classpath:tls/localhost.crt
+    certificate-private-key: classpath:tls/localhost.key
+
+spring:
+  application:
+    name: gateway-streaming-demo
+  codec:
+    log-request-details: true
+
+reactor:
+  netty:
+    http:
+      server:
+        accessLogEnabled: true
+
+logging:
+  level:
+    root: INFO
+    com.example.streaming: INFO
+    reactor.netty.http.server: DEBUG
+
+app:
+  stream:
+    delay: 1s

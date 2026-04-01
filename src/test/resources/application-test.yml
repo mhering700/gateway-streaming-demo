@@ -1,0 +1,14 @@
+server:
+  http2:
+    enabled: false
+  ssl:
+    enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.example.streaming: INFO
+
+app:
+  stream:
+    delay: 10ms
